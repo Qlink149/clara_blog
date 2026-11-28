@@ -1,0 +1,49 @@
+{
+  "title": "LinkedIn Sales Navigator vs AI Outreach Agent",
+  "slug": "linkedin-sales-navigator-vs-ai-outreach-agent",
+  "description": "LinkedIn Sales Navigator vs an AI outreach agent: a tool your team runs vs an agent that runs outreach and reports warm replies on WhatsApp. Which fits?",
+  "date": "2026-11-29",
+  "author": "Yogansh Banthia",
+  "category": "AI LinkedIn Outreach · Comparison",
+  "keyword": "linkedin sales navigator vs ai outreach agent",
+  "cluster": "linkedin",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "LinkedIn Sales Navigator vs AI outreach agent: a prospect search laptop linked to a phone chat",
+    "width": 1600,
+    "height": 904
+  },
+  "fit": {
+    "for": "B2B founders, sales heads and ops heads who already know LinkedIn is where their buyers are, but whose team has no time to search, message and follow up every day, and who can pay for a monthly agent that runs it for them.",
+    "notFit": "Teams that want one-off social media posting, anyone planning mass copy-paste blasting, or anyone without budget for a paid monthly service.",
+    "results": "Haique Surfaces, as of 21 Oct 2026: 345 reached, 107 accepted (31%), 14 replies. Sanjeet Ray, business coach, Oct 2026: 149 invites, 43 connections, 12 conversations, 3 warm leads. First demo within 7 days."
+  },
+  "faq_heading": "Questions sales heads ask about Sales Navigator vs an AI outreach agent",
+  "faqs": [
+    {
+      "q": "Is an AI outreach agent a replacement for LinkedIn Sales Navigator?",
+      "a": "Not exactly. Sales Navigator is a search and research tool that a person uses. An AI outreach agent is the worker: it finds the right people, sends personal notes, follows up and passes warm replies to you. Some teams keep Sales Navigator and let the agent do the daily work."
+    },
+    {
+      "q": "Do I need a Sales Navigator seat to use an AI outreach agent?",
+      "a": "No. The agent can work from a standard LinkedIn profile. If you already have Sales Navigator, its filters and saved lists can help the agent build a sharper target list."
+    },
+    {
+      "q": "Who sends the messages, me or the agent?",
+      "a": "The messages go from your own LinkedIn profile, written from facts you approve. The agent sends them at a modest daily pace, follows up two or three times, and stops the moment someone replies."
+    },
+    {
+      "q": "Is using an AI outreach agent safe for my LinkedIn account?",
+      "a": "Any automation carries some risk, and LinkedIn's rules restrict software that breaks its terms. The real danger is high-volume blasting. Keeping volume low, messages personal and a person checking the work keeps the risk low."
+    },
+    {
+      "q": "How quickly can we see whether an agent works for us?",
+      "a": "We aim to show you a first demo within 7 days. After going live, judge it over a full month on people reached, acceptances, real replies and booked calls."
+    }
+  ],
+  "sources": [
+    "https://business.linkedin.com/sales-solutions/sales-navigator",
+    "https://www.linkedin.com/legal/user-agreement",
+    "https://www.linkedin.com/help/linkedin/answer/a1341387"
+  ]
+}
