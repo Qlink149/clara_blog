@@ -1,0 +1,48 @@
+{
+  "title": "WhatsApp Chatbot vs Web Chatbot for D2C and Ecommerce Brands",
+  "slug": "whatsapp-chatbot-vs-web-chatbot-for-d2c-and-ecommerce-brands",
+  "description": "WhatsApp chatbot vs web chatbot for D2C and ecommerce brands in India: which one answers product questions, wins back carts and handles orders. Compare both.",
+  "date": "2026-12-03",
+  "author": "Yogansh Banthia",
+  "category": "AI Chatbots · D2C and Ecommerce",
+  "keyword": "whatsapp chatbot vs web chatbot for d2c and ecommerce brands",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "WhatsApp chatbot vs web chatbot for D2C brands: phone chat beside an online store page",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Founders and ecommerce heads of D2C and online brands in India who get product questions, cart drop-offs and order-status messages and are deciding between a WhatsApp chatbot and a web chatbot.",
+    "notFit": "You get only a few customer messages a week, or you have no budget for a paid monthly service.",
+    "results": "Clara AI builds and runs the chatbot for you, in English and Hindi, with a first demo within 7 days of getting your material."
+  },
+  "faq_heading": "Questions D2C and ecommerce brands ask about chatbots",
+  "faqs": [
+    {
+      "q": "Should a D2C brand start with a WhatsApp chatbot or a web chatbot?",
+      "a": "Start where you lose customers today. If shoppers leave product pages with unanswered questions, start with a web chatbot. If your team spends its day on order status and cart follow-ups, start with WhatsApp. Many brands add the second channel later on the same knowledge base."
+    },
+    {
+      "q": "Can a WhatsApp chatbot recover abandoned carts?",
+      "a": "Yes, once the shopper has shared a number and agreed to messages. A chatbot can nudge them inside WhatsApp's 24-hour reply window, or by an approved template after it, and the shopper can reply in the same chat."
+    },
+    {
+      "q": "Can one chatbot work on both my website and WhatsApp?",
+      "a": "Yes. Both channels can read from the same catalogue, policies and FAQ, so shoppers get the same answer on either one and you maintain a single set of answers."
+    },
+    {
+      "q": "Does the chatbot work in Hindi?",
+      "a": "Yes. Clara AI chatbots work in English and Hindi, including mixed Hinglish typing, and are tested on your real customer questions before going live."
+    },
+    {
+      "q": "What happens when the chatbot cannot answer?",
+      "a": "It hands over to your team with the chat history. For refunds, damaged items and upset customers, a person takes over, and a callback form can be offered if no agent replies in time."
+    },
+    {
+      "q": "How fast can a chatbot go live?",
+      "a": "Clara AI aims to show you a first demo within 7 days of receiving your catalogue, policies and sample questions. Going fully live depends on your integrations and testing."
+    }
+  ],
+  "sources": []
+}
