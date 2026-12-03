@@ -1,0 +1,44 @@
+{
+  "title": "Sales Dashboard for Multi-Branch Retail in India",
+  "slug": "sales-dashboard-for-multi-branch-retail-in-india",
+  "description": "A sales dashboard for multi-branch retail in India shows every branch's sales, stock and enquiries in one live view, so retail heads can act the same day.",
+  "date": "2026-12-04",
+  "author": "Yogansh Banthia",
+  "category": "Operations Intelligence · Retail",
+  "keyword": "sales dashboard for multi-branch retail in india",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "Sales dashboard for multi-branch retail in India: a laptop showing branch performance on one screen",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Retail operations heads and owners of multi-branch retail businesses in India who wait for branch reports in spreadsheets and want one live view of sales, stock and customer enquiries.",
+    "notFit": "You run a single shop, or you have no budget for a paid monthly service.",
+    "results": "Clara AI builds and runs the dashboard for you, on the systems you already use, with a first demo within 7 days of getting your material."
+  },
+  "faq_heading": "Questions retail heads ask about sales dashboards",
+  "faqs": [
+    {
+      "q": "What should a sales dashboard for multi-branch retail show?",
+      "a": "At minimum: sales by branch against target, the best and slowest products per branch, stock that is running low, and how quickly each branch answers customer enquiries. Start with the few measures your managers act on every day, then add more."
+    },
+    {
+      "q": "Can it work if my branches use different billing systems or spreadsheets?",
+      "a": "Yes. Different point-of-sale systems, inventory tools and spreadsheets can be connected, cleaned and matched, so every branch is measured the same way on one screen."
+    },
+    {
+      "q": "How is this different from a daily sales report?",
+      "a": "A daily report is a snapshot sent once a day. A dashboard is a live view you can open any time, drill into by branch or product, and use to spot a problem the same day. Many retailers use both: a short morning summary and the dashboard behind it."
+    },
+    {
+      "q": "Can the dashboard include customer enquiries from WhatsApp and calls?",
+      "a": "Yes. Conversations handled by a chatbot or an AI calling agent can feed the same dashboard, so you see lead volume and response times next to sales for each branch."
+    },
+    {
+      "q": "How fast can I see a first version?",
+      "a": "Clara AI aims to show you a first demo within 7 days of receiving your sales sample, branch list and measures. Going fully live depends on how many systems are connected and how clean the data is."
+    }
+  ],
+  "sources": []
+}
