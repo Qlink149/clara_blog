@@ -1,0 +1,45 @@
+{
+  "title": "How Much Does an AI Chatbot Cost in Saudi Arabia?",
+  "slug": "ai-chatbot-cost-in-saudi-arabia",
+  "description": "How much does an AI chatbot cost in Saudi Arabia? See what drives the cost for clinics and B2B teams, and how to compare web and WhatsApp quotes.",
+  "date": "2026-12-10",
+  "author": "Yogansh Banthia",
+  "category": "AI Chatbots · Cost Guide",
+  "keyword": "ai chatbot cost in saudi arabia",
+  "cluster": "general",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "How much does an AI chatbot cost in Saudi Arabia: phone showing a chat on WhatsApp and web",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Founders, operations heads and clinic managers in Saudi Arabia who are comparing chatbot quotes for WhatsApp and the website, and want to know what they are actually paying for.",
+    "notFit": "Anyone who needs a free tool, a one-off script with no upkeep, or a bot with no real system behind it, and teams with no budget for a paid monthly service.",
+    "results": "Clara AI builds and runs the chatbot for you, in Arabic, English and Hindi, with a first demo within 7 days of receiving your material."
+  },
+  "faq_heading": "Questions Saudi businesses and clinics ask about AI chatbot costs",
+  "faqs": [
+    {
+      "q": "How much does an AI chatbot cost in Saudi Arabia?",
+      "a": "There is no single price. The cost depends on the channels, the languages, whether the bot answers from your own content, which systems it connects to, how handover to a person works, and who manages it after launch. Share these details with a vendor to get an accurate quote."
+    },
+    {
+      "q": "Is a WhatsApp chatbot more expensive than a website chatbot?",
+      "a": "A single channel is the simpler scope. Adding WhatsApp means a second channel with its own message rules and template approvals, so the setup and running work grows. In Saudi Arabia many customers expect WhatsApp, so most teams plan for both."
+    },
+    {
+      "q": "Does Arabic support change the cost?",
+      "a": "Yes. Arabic, English and Hindi each need testing on real customer messages, including mixed Arabic and English. More languages mean more setup and review work, not just a translation."
+    },
+    {
+      "q": "What is the difference between a WhatsApp platform and a managed AI chatbot?",
+      "a": "A WhatsApp platform gives you software and leaves building the flows and fixing them to your team. A managed AI chatbot is built on your own content, connected to your systems and improved for you, so it suits teams with no technical staff."
+    },
+    {
+      "q": "How soon can we see a demo on our own material?",
+      "a": "Share your common customer questions, your approved answers and a few sample chats. Clara AI aims to show you a first demo within 7 days of receiving that material. Going fully live depends on your integrations and testing."
+    }
+  ],
+  "sources": []
+}
