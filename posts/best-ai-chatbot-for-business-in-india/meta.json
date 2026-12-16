@@ -41,5 +41,7 @@
       "a": "Ask which channels and languages it supports, where its answers come from, what happens when it does not know, how a person takes over, which of your tools it connects to, and who maintains it after launch. Ask every vendor the same questions so the answers can be compared."
     }
   ],
-  "sources": []
+  "sources": [
+    "https://business.whatsapp.com/products/business-platform"
+  ]
 }
