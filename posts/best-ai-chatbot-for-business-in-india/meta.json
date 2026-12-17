@@ -1,0 +1,47 @@
+{
+  "title": "Best AI Chatbot for Business in India: Web vs WhatsApp",
+  "slug": "best-ai-chatbot-for-business-in-india",
+  "description": "Looking for the best AI chatbot for business in India? Compare rule-based, SaaS builder and custom managed bots, and web vs WhatsApp, in English and Hindi.",
+  "date": "2026-12-17",
+  "author": "Yogansh Banthia",
+  "category": "AI Chatbots · Comparison",
+  "keyword": "best ai chatbot for business in india",
+  "cluster": "general",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "Best AI chatbot for business in India: a phone chat and a website chat widget",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Indian business owners, founders and sales or operations heads who want an AI chatbot that answers customers on WhatsApp or their website, in English and Hindi, and who can pay for a monthly managed service instead of building it themselves.",
+    "notFit": "Anyone who only needs a basic menu bot they will set up and maintain alone, anyone who wants one-off social media posting, or anyone without budget for a paid monthly service.",
+    "results": "KISNA Diamond & Gold uses a WhatsApp chatbot called KIA, built by Clara AI, which answers product and store questions and books store visits or callbacks. First demo within 7 days."
+  },
+  "faq_heading": "Questions Indian business owners ask about choosing an AI chatbot",
+  "faqs": [
+    {
+      "q": "What is the best AI chatbot for a business in India?",
+      "a": "There is no single best product. The best choice is the type that fits your channel, your languages and your systems. Rule-based bots suit fixed menus, SaaS builders suit simple flows you manage yourself, and a custom managed chatbot suits businesses that need answers from their own content, CRM connections and a clear handover to a person."
+    },
+    {
+      "q": "Should an Indian business choose a WhatsApp chatbot or a website chatbot?",
+      "a": "If your customers already message you on WhatsApp, start there, because most Indian buyers use it daily and replies get seen quickly. If most of your leads arrive from search or paid traffic to your site, a web chatbot catches them at the moment of interest. Many businesses end up running both with one shared set of answers."
+    },
+    {
+      "q": "Can an AI chatbot reply in Hindi as well as English?",
+      "a": "Yes. A well-built AI chatbot can understand and answer in both English and Hindi, including Hinglish typed in Roman letters. Test it with real customer messages from your own business before you go live, because wording and local terms vary by city and industry."
+    },
+    {
+      "q": "How long does it take to set up an AI chatbot?",
+      "a": "A simple rule-based bot can be live in days, but it only handles fixed menus. For a custom AI chatbot, we aim to show you a first demo within 7 days of receiving your material, then refine it with your team before it talks to customers."
+    },
+    {
+      "q": "What should I check before I choose a chatbot vendor?",
+      "a": "Ask which channels and languages it supports, where its answers come from, what happens when it does not know, how a person takes over, which of your tools it connects to, and who maintains it after launch. Ask every vendor the same questions so the answers can be compared."
+    }
+  ],
+  "sources": [
+    "https://business.whatsapp.com/products/business-platform"
+  ]
+}
