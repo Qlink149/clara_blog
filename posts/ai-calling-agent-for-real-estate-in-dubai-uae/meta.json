@@ -1,0 +1,51 @@
+{
+  "title": "AI Calling Agent for Real Estate in Dubai & UAE",
+  "slug": "ai-calling-agent-for-real-estate-in-dubai-uae",
+  "description": "How an AI calling agent for real estate in Dubai and the UAE qualifies portal enquiries in English, Arabic and Hindi, books viewings and respects TDRA rules.",
+  "date": "2026-12-24",
+  "author": "Yogansh Banthia",
+  "category": "AI Calling Agents · UAE Real Estate",
+  "keyword": "ai calling agent for real estate in dubai",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "AI calling agent for real estate in Dubai and UAE smartphone call graphic with English, Arabic and Hindi chips",
+    "width": 1600,
+    "height": 900
+  },
+  "faq_heading": "Common questions about AI calling agents for UAE real estate",
+  "faqs": [
+    {
+      "q": "Which languages can an AI calling agent speak with Dubai and UAE property buyers?",
+      "a": "Clara AI builds calling agents that speak English, Arabic and Hindi. The agent can match the buyer's preferred language on the call and log a clean summary for your sales team in your CRM and on WhatsApp."
+    },
+    {
+      "q": "Does an AI calling agent follow UAE telemarketing and DNCR rules?",
+      "a": "Yes, when configured properly. The agent calls inbound enquiries who requested property details, respects UAE calling hours, honours opt-out requests immediately and checks numbers against your Do Not Call list. Your legal adviser should confirm your team's compliance with Cabinet Resolution No. 56 of 2024."
+    },
+    {
+      "q": "Can it connect to Property Finder, Bayut, Dubizzle and our real estate CRM?",
+      "a": "Yes. New enquiries from property portals, Meta ads and your website feed into the calling workflow, and call outcomes, transcripts and booked viewing slots are written back to your CRM."
+    },
+    {
+      "q": "How fast can Clara AI show a working demo on our own property enquiries?",
+      "a": "Clara AI aims to deliver a first working demo within 7 days of receiving your call scripts, project brochures and handover rules, so your sales head can hear real calls before going live."
+    },
+    {
+      "q": "When does a human broker take over the conversation?",
+      "a": "A human broker handles price negotiations, payment-plan exceptions, legal questions and any buyer who asks for a person. The agent qualifies budget, area, unit type and viewing slot, then hands over a warm summary."
+    }
+  ],
+  "sources": [
+    "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+    "https://www.uaelegislation.gov.ae/en/legislations/2519"
+  ],
+  "cta": {
+    "heading": "Want to hear your own Dubai property enquiries handled in minutes?",
+    "text": "Book a free demo with Clara AI."
+  },
+  "fit": {
+    "for": "Dubai and UAE real estate developers, brokerages and off-plan sales heads handling steady portal and ad enquiries who lose buyers to slow callbacks.",
+    "notFit": "Solo agents with only a handful of enquiries a week, or teams looking for cold-calling blasts to purchased lists without buyer consent.",
+    "results": "Clara AI builds, runs and tunes the calling agent for you in English, Arabic and Hindi, with a first demo within 7 days of receiving your material."
+  }
+}
