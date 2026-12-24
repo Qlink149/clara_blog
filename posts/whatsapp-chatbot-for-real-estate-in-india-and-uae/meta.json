@@ -1,0 +1,48 @@
+{
+  "title": "WhatsApp Chatbot for Real Estate in India and UAE",
+  "slug": "whatsapp-chatbot-for-real-estate-in-india-and-uae",
+  "description": "How a WhatsApp chatbot for real estate in India and UAE answers portal enquiries in English, Hindi and Arabic, qualifies buyers and books site visits.",
+  "date": "2026-12-25",
+  "author": "Yogansh Banthia",
+  "category": "AI Chatbots · India and UAE Real Estate",
+  "keyword": "whatsapp chatbot for real estate in india and uae",
+  "cluster": "general",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "WhatsApp chatbot for real estate in India and UAE on a phone, with English, Hindi and Arabic language chips",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Developer and brokerage sales heads in India and the UAE who get steady portal, ad and website enquiries and lose buyers when WhatsApp replies arrive hours later.",
+    "notFit": "Solo brokers with only a handful of enquiries a week, teams that want unsolicited bulk WhatsApp blasts, or anyone looking for a free menu bot to maintain alone.",
+    "results": "Clara AI builds, runs and tunes the chatbot for you in English, Hindi and Arabic, with a first demo within 7 days of receiving your material."
+  },
+  "faq_heading": "Questions sales heads ask about a real estate WhatsApp chatbot",
+  "faqs": [
+    {
+      "q": "Can a WhatsApp chatbot for real estate reply in Hindi and Arabic as well as English?",
+      "a": "Yes. A well-built chatbot can read the language of the buyer's message and reply in English, Hindi or Arabic, including Hinglish typed in Roman letters. Test it on real enquiries from your own projects before it talks to buyers."
+    },
+    {
+      "q": "Does the chatbot replace our brokers?",
+      "a": "No. It handles the first reply, basic qualification and site-visit booking. Brokers still handle negotiation, payment-plan exceptions, legal questions and any buyer who asks for a person."
+    },
+    {
+      "q": "Can it connect to property portals and our CRM?",
+      "a": "Yes. Enquiries from portals, Meta ads and your website can open a WhatsApp conversation, and the qualified details, preferred visit slot and chat summary can be written back to your CRM."
+    },
+    {
+      "q": "What happens after the 24-hour WhatsApp window?",
+      "a": "A business can reply freely for 24 hours after the customer's last message. After that, WhatsApp allows only pre-approved message templates, so follow-ups outside the window need templates your team has approved."
+    },
+    {
+      "q": "How soon can we see a working demo?",
+      "a": "Clara AI aims to show a first working demo within 7 days of receiving your project brochures, FAQs, qualification questions and handover rules."
+    }
+  ],
+  "sources": [
+    "https://hbr.org/2011/03/the-short-life-of-online-sales-leads",
+    "https://business.whatsapp.com/products/business-platform"
+  ]
+}
