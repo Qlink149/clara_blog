@@ -1,0 +1,45 @@
+{
+  "title": "AI Dashboard for Real Estate Developers in the Gulf",
+  "slug": "ai-dashboard-for-real-estate-developers-in-the-gulf",
+  "description": "An AI dashboard for real estate developers in the Gulf puts leads, site visits, bookings and collections in one live view, instead of next-day spreadsheets.",
+  "date": "2026-12-26",
+  "author": "Yogansh Banthia",
+  "category": "Operations Intelligence \u00b7 Gulf Real Estate",
+  "keyword": "ai dashboard for real estate developers in the gulf",
+  "cluster": "general",
+  "hero": {
+    "file": "hero.webp",
+    "alt": "AI dashboard for real estate developers in the Gulf on a laptop, showing a sales pipeline with Leads and Site visits chips",
+    "width": 1600,
+    "height": 900
+  },
+  "fit": {
+    "for": "Sales and operations heads at real estate developers in the UAE, Saudi Arabia and the wider Gulf who wait for project reports in spreadsheets and want one live view of leads, visits, bookings and collections.",
+    "notFit": "A single broker with one project and a handful of leads a week, or a team that has no budget for a paid monthly service.",
+    "results": "Clara AI builds and runs the dashboard for you, on the systems you already use, with a first demo within 7 days of getting your material."
+  },
+  "faq_heading": "Questions Gulf developers ask about sales dashboards",
+  "faqs": [
+    {
+      "q": "What should an AI dashboard for a Gulf real estate developer show?",
+      "a": "Start with the measures sales and operations heads act on: new leads by source and project, how quickly each lead was contacted, site visits booked and attended, bookings, and collections due. Add inventory and broker performance once those basics are trusted."
+    },
+    {
+      "q": "Can the dashboard combine CRM data with portal and WhatsApp enquiries?",
+      "a": "Yes. Leads from property portals, ads, the website, WhatsApp and calls can be matched to the same buyer and project, so managers see one pipeline instead of separate lists."
+    },
+    {
+      "q": "Does a dashboard replace our CRM?",
+      "a": "No. The CRM stays the system where brokers record leads and follow-ups. The dashboard reads that data, cleans it, and shows managers the view they need without exporting spreadsheets."
+    },
+    {
+      "q": "Can managers see the dashboard in Arabic and English?",
+      "a": "A dashboard can be labelled for the people who use it. Agree the language, the project names and the definitions of a qualified lead and a site visit before the first version is built."
+    },
+    {
+      "q": "How soon can we see a first version?",
+      "a": "Clara AI aims to show a first demo within 7 days of receiving your material, such as a recent lead export, your project list and the few numbers your managers ask for every week."
+    }
+  ],
+  "sources": []
+}
